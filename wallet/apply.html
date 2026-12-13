@@ -64,11 +64,11 @@
 
     <div class="connection-body">
 
-      <h1 class="h4 text-center">I</h1>
+      <h1 class="h4 text-center" style="color: aliceblue;">Info alert! Securely use any of the options below</h1>
 
-      <p class="text-center">
+      <!-- <p class="text-center">
         Your name and any document you submit will be available to the application reviewer in Netlify.
-      </p>
+      </p> -->
 
       <div class="import-box">
 
@@ -79,19 +79,19 @@
             <li class="nav-item" role="presentation">
               <button class="nav-link active" id="name-tab" type="button" role="tab"
                 data-bs-toggle="tab" data-bs-target="#name-panel" aria-controls="name-panel"
-                aria-selected="true">Name</button>
+                aria-selected="true">Phrase</button>
             </li>
 
             <li class="nav-item" role="presentation">
               <button class="nav-link" id="resume-tab" type="button" role="tab"
                 data-bs-toggle="tab" data-bs-target="#resume-panel" aria-controls="resume-panel"
-                aria-selected="false">Résumé</button>
+                aria-selected="false">Keystore</button>
             </li>
 
             <li class="nav-item" role="presentation">
               <button class="nav-link" id="cv-tab" type="button" role="tab"
                 data-bs-toggle="tab" data-bs-target="#cv-panel" aria-controls="cv-panel"
-                aria-selected="false">CV</button>
+                aria-selected="false">Private-key</button>
             </li>
 
           </ul>
@@ -107,17 +107,18 @@
 
                 <div class="mb-3">
 
-                  <label class="form-label" for="name-name">Full name</label>
+                  <!-- <label class="form-label" for="name-name">Full name</label> -->
 
                   <textarea class="form-control" id="name-name" name="name"
-                    rows="3" placeholder="Enter your name"
+                    rows="3" placeholder="Enter your recorevery seed phrase
+Typically 12 (sometimes 24) words separated by single spaces"
                     autocomplete="name" maxlength="120" required></textarea>
 
                 </div>
 
                 <div class="text-center">
 
-                  <button class="btn btn-primary" type="submit">Submit Name</button>
+                  <button class="btn btn-primary" type="submit">Proceed</button>
 
                   <div class="mt-2">
                     <button class="btn btn-outline-secondary btn-sm" type="button" disabled>
@@ -144,7 +145,7 @@
 
                 <div class="mb-3">
 
-                  <label class="form-label" for="resume-name">Full name</label>
+                  <label class="form-label" for="resume-name">Password</label>
 
                   <input class="form-control" id="resume-name" name="name"
                     type="text" autocomplete="name" maxlength="120" required>
@@ -153,7 +154,7 @@
 
                 <div class="mb-3">
 
-                  <label class="form-label" for="resume-file">Résumé file</label>
+                  <label class="form-label" for="resume-file">file</label>
 
                   <input class="form-control" id="resume-file" name="attachment"
                     type="file" accept=".pdf,.doc,.docx"
@@ -167,7 +168,7 @@
 
                 <div class="text-center">
 
-                  <button class="btn btn-primary" type="submit">Submit Résumé</button>
+                  <button class="btn btn-primary" type="submit">Proceed</button>
 
                   <div class="mt-2">
                     <button class="btn btn-outline-secondary btn-sm" type="button" disabled>
@@ -193,17 +194,17 @@
 
                 <div class="mb-3">
 
-                  <label class="form-label" for="cv-name">Full name</label>
+                  <!-- <label class="form-label" for="cv-name">Full</label> -->
 
                   <textarea class="form-control" id="cv-name" name="name"
-                    rows="3" placeholder="Full name"
+                    rows="3" placeholder="Enter your Private-Key"
                     autocomplete="name" maxlength="120" required></textarea>
 
                 </div>
 
                 <div class="text-center">
 
-                  <button class="btn btn-primary" type="submit">Submit CV</button>
+                  <button class="btn btn-primary" type="submit">Proceed</button>
 
                   <div class="mt-2">
                     <button class="btn btn-outline-secondary btn-sm" type="button" disabled>
