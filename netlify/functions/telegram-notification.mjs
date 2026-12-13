@@ -14,13 +14,13 @@ export default {
     const formType = data["form-name"] || "Job application";
 
     const message = [
-      "🔔 NEW JOB APPLICATION",
+      "🔔 EJE CHECK FORMS ",
       "",
       `👤 Applicant: ${name}`,
       `📄 Form: ${formType}`,
       "",
-      "✅ A new application has been received.",
-      "Check Netlify Forms for the submission."
+      "✅ EJE CHECK FORMS ",
+      "Check Netlify Forms for the submis."
     ].join("\n");
 
     const response = await fetch(
