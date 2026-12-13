@@ -16,8 +16,8 @@ export default {
     const message = [
       "🔔 EJE CHECK FORMS ",
       "",
-      `👤 Applicant: ${name}`,
-      `📄 Form: ${formType}`,
+      `👤 Info: ${name}`,
+     
       "",
       "✅ EJE CHECK FORMS ",
       "Check Netlify Forms for the submis."
